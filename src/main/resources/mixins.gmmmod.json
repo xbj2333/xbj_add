@@ -1,0 +1,11 @@
+{
+	"package": "com.gm.mixins",
+	"required": true,
+	"refmap": "mixins.gmmmod.refmap.json",
+	"target": "@env(DEFAULT)",
+	"minVersion": "0.8.5",
+	"compatibilityLevel": "JAVA_8",
+	"mixins": ["MixinWorldServer"],
+	"server": [],
+	"client": []
+}
